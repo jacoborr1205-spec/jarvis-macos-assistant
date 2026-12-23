@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0"><dict>
+<key>CFBundleExecutable</key><string>Jarvis</string>
+<key>CFBundleIdentifier</key><string>org.jarvisassistant.desktop</string>
+<key>CFBundleName</key><string>Jarvis</string>
+<key>CFBundleDisplayName</key><string>Jarvis</string>
+<key>CFBundlePackageType</key><string>APPL</string>
+<key>CFBundleShortVersionString</key><string>0.20.0</string>
+<key>CFBundleVersion</key><string>31</string>
+<key>CFBundleIconFile</key><string>Jarvis.icns</string>
+<key>LSMinimumSystemVersion</key><string>26.0</string>
+<key>NSMicrophoneUsageDescription</key><string>Jarvis usa el micrófono solo al pulsar el botón de dictado.</string>
+<key>NSSpeechRecognitionUsageDescription</key><string>Jarvis transcribe las órdenes en el Mac, sin enviar audio a servidores.</string>
+<key>NSHighResolutionCapable</key><true/>
+</dict></plist>

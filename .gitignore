@@ -1,0 +1,8 @@
+build/
+.env
+.env.*
+*.log
+*.zip
+.DS_Store
+node_modules/
+*.app/
